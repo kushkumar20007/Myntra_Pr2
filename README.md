@@ -21,7 +21,7 @@ An interactive **Power BI** report that analyses Myntra e-commerce orders across
 ---
  ## 🎥 Video Demonstration
 
-[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](video)
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](https://drive.google.com/file/d/1mOm6Vx6TrLm22_OJ_RwVBJcdb_nF13U5/view?usp=sharing)
 ## 🎯 Project Objective
  
 To turn raw order data into a clear, filterable dashboard that supports business questions such as:
